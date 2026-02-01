@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<form id="studentForm">
+    <input type="hidden" id="studentId">
+    <input type="text" id="name" placeholder="Name" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <button type="submit">Add</button>
+</form>
+    <input type="text" id="search" placeholder="Search">
+    
+    <select id="sortBy">
+        <option value="id">Sort by ID</option>
+        <option value="name">Sort by Name</option>
+        <option value="email">Sort by Email</option>
+    </select>
+
+    <select id="order">
+        <option value="asc">asc</option>
+        <option value="desc">desc</option>
+    </select>
+
+    <button onclick="loadStudents()">search</button>
+</div>
+
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody id="studentTable"></tbody>
+</table>
+<div>
+    <button id="prevBtn" onclick="changePage(-1)">prev</button>
+    <span id="pageInfo"></span>
+    <button id="nextBtn" onclick="changePage(1)">next</button>
+</div>
+
+
+<script src="/static/script.js"></script>
+</body>
+</html>
